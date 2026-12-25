@@ -1,0 +1,33 @@
+{
+  "name": "myos",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node tests/smoke.cjs",
+    "format": "prettier --write src/ tests/ vite.config.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/q103413/30min_guides.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/q103413/30min_guides/issues"
+  },
+  "homepage": "https://github.com/q103413/30min_guides#readme",
+  "private": true,
+  "dependencies": {
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
